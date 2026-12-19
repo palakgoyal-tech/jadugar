@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PocketTrack | Expense Tracker</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="shell"><header><div><p class="eyebrow">PERSONAL FINANCE</p><h1>PocketTrack</h1><p class="muted">Know where your money goes.</p></div><span class="pill">Expense tracker</span></header>
+<section class="summary"><article><span>Total expenses</span><strong id="total">₹0.00</strong></article><article><span>Transactions</span><strong id="count">0</strong></article></section>
+<section class="panel"><h2>Add an expense</h2><form id="expense-form"><label>Description<input name="title" placeholder="e.g. Groceries" required></label><label>Amount (₹)<input name="amount" type="number" min="0.01" step="0.01" required></label><label>Category<select name="category"><option>Food</option><option>Travel</option><option>Shopping</option><option>Bills</option><option>Education</option><option>Other</option></select></label><label>Date<input name="date" type="date"></label><button>Add expense</button></form></section>
+<section class="panel"><div class="section-head"><h2>Recent expenses</h2><input id="search" placeholder="Search expenses"></div><p id="notice" class="notice"></p><div id="expenses" class="expense-list"></div></section>
+</main><script src="app.js"></script></body></html>

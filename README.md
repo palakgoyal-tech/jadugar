@@ -49,3 +49,4 @@ Local changes
 =======
 Other branch changes
 >>>>>>> feature-conflict
+Reviewing changes before merging.

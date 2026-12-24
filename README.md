@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # trial-3
 =======
 # 01-PocketTrack-Expense-Tracker
@@ -29,3 +30,11 @@ A small full-stack expense tracker built with Express, MongoDB and vanilla JavaS
 - Create a separate branch, make another change, and merge it.
 - Verify that `.env` is not tracked: run `git status --ignored`.
 >>>>>>> b566d76 (initial project)
+=======
+# xyz
+>>>>>>> orign/main
+<<<<<<< HEAD
+(local README content)
+=======
+(GitHub README content)
+>>>>>>> origin/main

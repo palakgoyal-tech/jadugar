@@ -38,3 +38,15 @@ A small full-stack expense tracker built with Express, MongoDB and vanilla JavaS
 =======
 (GitHub README content)
 >>>>>>> origin/main
+Dashboard feature practice
+<<<<<<< HEAD
+welcome to pocket track expense tracker
+=======
+welcome to pocket track dashboard
+>>>>>>> feature-conflict
+<<<<<<< HEAD
+Local changes
+=======
+Other branch changes
+>>>>>>> feature-conflict
+Reviewing changes before merging.
